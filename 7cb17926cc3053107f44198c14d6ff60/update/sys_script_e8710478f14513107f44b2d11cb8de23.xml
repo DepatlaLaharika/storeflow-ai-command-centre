@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_snc_storeflow_0_store_issue</collection>
+        <condition>current.issue_category.changes() || current.business_impact.changes()</condition>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>SF - Priority matrix</name>
+        <order>200</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+    var cat = current.getValue('issue_category') || '';
+    var imp = current.getValue('business_impact') || '';
+    if (!cat && !imp) return;
+
+    var isPosPrinter = (cat == 'pos' || cat == 'printer');
+    var p = 0, reason = '';
+
+    // Section 5.1 matrix - first match wins
+    if (cat == 'refrigeration' && imp == 'inventory_at_risk') {
+        p = 1; reason = 'Refrigeration fault risking perishable stock: urgent Facilities assessment';
+    } else if (isPosPrinter && imp == 'checkout_blocked') {
+        p = 2; reason = 'POS outage affecting checkout operations';
+    } else if (cat == 'refrigeration' && imp == 'partial_disruption') {
+        p = 2; reason = 'Refrigeration unit degraded: assess before stock is affected';
+    } else if (cat == 'stock_out' && imp == 'partial_disruption') {
+        p = 3; reason = 'Product availability affected on shelf';
+    } else if (isPosPrinter && imp == 'partial_disruption') {
+        p = 3; reason = 'Checkout slowed but still operating';
+    } else if (cat == 'equipment' && imp == 'partial_disruption') {
+        p = 3; reason = 'Store equipment fault with partial impact';
+    } else if (cat == 'planogram') {
+        p = 4; reason = 'Merchandising layout issue, no trading impact';
+    } else if (imp == 'minor') {
+        p = 4; reason = 'Limited operational impact';
+    } else if (cat == 'other') {
+        p = 3; reason = 'Unclassified issue sent for triage review';
+    }
+    // Fallback for combinations the matrix does not list
+    else if (imp == 'checkout_blocked' || imp == 'inventory_at_risk') {
+        p = 2; reason = 'High business impact: ' + current.business_impact.getDisplayValue();
+    } else if (imp == 'partial_disruption') {
+        p = 3; reason = 'Partial disruption to store operations';
+    } else {
+        p = 4; reason = 'No matrix match (category=' + cat + ', impact=' + imp + ')';
+    }
+
+    current.setValue('priority', p);
+    current.setValue('priority_reason', reason);
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 10:29:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e8710478f14513107f44b2d11cb8de23</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SF - Priority matrix</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_script_e8710478f14513107f44b2d11cb8de23</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 10:29:23</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=e8710478f14513107f44b2d11cb8de23"/>
+</record_update>

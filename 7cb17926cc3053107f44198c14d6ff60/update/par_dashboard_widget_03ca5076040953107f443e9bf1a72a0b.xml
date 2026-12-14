@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">7405dc3a04c553107f443e9bf1a72a90</canvas>
+        <component display_value="List">7ff373544303121093711347efb8f23c</component>
+        <component_props>{"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showHeader":true,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":true,"headingLevel":2,"limit":10,"columnLimit":0,"maxCharLimit":40,"showPersonalization":false,"hideDotwalk":false,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":true,"showColumnSorting":true,"allowAdditionalGroupByPerMetric":false,"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4X3NuY19zdG9yZWZsb3dfMF9zdG9yZV9pc3N1ZTE3OTcwOTU5Nzg2MTA=","groupByField":"priority","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"hideZeroValues":false}],"sortByOrder":"desc","followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"componentId":"j8wdzg51","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","filterConfigurations":"@state.parFilters","columns":"number,store,short_description,priority,state,assignment_group","table":"x_snc_storeflow_0_store_issue","groupByField":"priority","showLinks":true,"wrapCellContent":"useLineBreaksUserPref","showViewAll":true,"showInlineEditing":true,"allowListPagination":true,"lineClamp":1,"headerTitleAlignment":"start","headerTitle":"Open Critical and High Priority Issues","showBorder":true,"showExportOption":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Store Issue","sourceType":"table","tableOrViewName":"x_snc_storeflow_0_store_issue","filterQuery":"active=true^priorityIN1,2^stateNOT IN6,3,7","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19zdG9yZWZsb3dfMF9zdG9yZV9pc3N1ZTE3OTcwOTU5Nzg2MTA=","dataCategories":["trend","group","simple"]}],"bareBorder":false,"additionalGroupByConfig":[{"id":"priority","label":"Priority"},{"id":"state","label":"State"}],"showAdditionalGroupBySelector":false,"description":"Live list of open P1 and P2 issues, grouped by priority, that need attention first."}</component_props>
+        <h>26</h>
+        <name/>
+        <required_translations>[{"comment":"","code":"PAR_DASHBOARD.7405dc3a04c553107f443e9bf1a72a90.03ca5076040953107f443e9bf1a72a0b","message":"Live list of open P1 and P2 issues, grouped by priority, that need attention first."},{"comment":"","code":"PAR_DASHBOARD.7405dc3a04c553107f443e9bf1a72a90.03ca5076040953107f443e9bf1a72a0b","message":"No data available."},{"comment":"","code":"PAR_DASHBOARD.7405dc3a04c553107f443e9bf1a72a90.03ca5076040953107f443e9bf1a72a0b","message":"There are no scores available for the selected criteria. Contact your admin for more info."},{"comment":"","code":"PAR_DASHBOARD.7405dc3a04c553107f443e9bf1a72a90.03ca5076040953107f443e9bf1a72a0b","message":"Open Critical and High Priority Issues"},{"comment":"","code":"PAR_DASHBOARD.7405dc3a04c553107f443e9bf1a72a90.03ca5076040953107f443e9bf1a72a0b","message":"Live list of open P1 and P2 issues, grouped by priority, that need attention first."},{"comment":"","code":"PAR_DASHBOARD.7405dc3a04c553107f443e9bf1a72a90.03ca5076040953107f443e9bf1a72a0b","message":"Store Issue"},{"comment":"","code":"PAR_DASHBOARD.7405dc3a04c553107f443e9bf1a72a90.03ca5076040953107f443e9bf1a72a0b","message":"Priority"},{"comment":"","code":"PAR_DASHBOARD.7405dc3a04c553107f443e9bf1a72a90.03ca5076040953107f443e9bf1a72a0b","message":"State"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-12 17:26:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>03ca5076040953107f443e9bf1a72a0b</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>par_dashboard_widget_03ca5076040953107f443e9bf1a72a0b</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-13 13:00:06</sys_updated_on>
+        <visualization/>
+        <w>24</w>
+        <widget_props/>
+        <x>1</x>
+        <y>18</y>
+    </par_dashboard_widget>
+</record_update>

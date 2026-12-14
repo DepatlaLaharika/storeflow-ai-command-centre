@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8fae6c60110d13107f44f193c08be357" label="Store Asset" max_length="40" name="x_snc_storeflow_0_store_asset" type="collection">
+        <element choice="1" default="working" label="Asset Status" max_length="40" name="asset_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Working" sequence="10" value="working"/>
+                <element inactive_on_update="false" label="Faulty" sequence="20" value="faulty"/>
+                <element inactive_on_update="false" label="Under Repair" sequence="30" value="under_repair"/>
+            </choice>
+        </element>
+        <element display="true" label="Asset Tag" mandatory="true" max_length="40" name="asset_tag" type="string" unique="true"/>
+        <element choice="1" label="Asset Type" max_length="40" name="asset_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Receipt Printer" sequence="20" value="receipt_printer"/>
+                <element inactive_on_update="false" label="Refrigerator" sequence="30" value="refrigerator"/>
+                <element inactive_on_update="false" label="Scanner" sequence="50" value="scanner"/>
+                <element inactive_on_update="false" label="Freezer" sequence="40" value="freezer"/>
+                <element inactive_on_update="false" label="POS Terminal" sequence="10" value="pos_terminal"/>
+            </choice>
+        </element>
+        <element default="0" label="Failures (30 days)" max_length="40" name="failures_30_days" type="integer"/>
+        <element label="Store" mandatory="true" max_length="32" name="store" reference="x_snc_storeflow_0_store" type="reference"/>
+        <index name="index">
+            <element name="store"/>
+        </index>
+        <index name="index2" unique="true">
+            <element name="asset_tag"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_snc_storeflow_0_store_issue</collection>
+        <condition>current.operation() == 'insert' || current.issue_category.changes()</condition>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>SF - Auto-route by category</name>
+        <order>500</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+    var map = {
+        pos: 'IT - Store Systems',
+        printer: 'IT - Store Systems',
+        refrigeration: 'Facilities - Store Maintenance',
+        equipment: 'Facilities - Store Maintenance',
+        stock_out: 'Merchandising - HQ',
+        planogram: 'Merchandising - HQ',
+        other: 'Store Operations Triage'
+    };
+
+    var isInsert = current.operation() == 'insert';
+    if (isInsert && !current.assignment_group.nil()) return; // keep a group someone set by hand
+
+    var cat = current.getValue('issue_category') || '';
+    var groupName = map[cat] || 'Store Operations Triage';
+
+    var g = new GlideRecord('sys_user_group');
+    if (!g.get('name', groupName)) {
+        gs.addErrorMessage('Routing group not found: ' + groupName);
+        return;
+    }
+    if (current.getValue('assignment_group') == g.getUniqueValue()) return;
+
+    current.setValue('assignment_group', g.getUniqueValue());
+
+    var note;
+    if (isInsert) {
+        note = 'Auto-routed to ' + groupName + ' (category: ' + (current.issue_category.getDisplayValue() || 'none') + ').';
+        if (cat && !map[cat]) note += ' Unmapped category value "' + cat + '" sent to triage.';
+    } else {
+        current.setValue('assigned_to', ''); // new team picks it up
+        note = 'Re-routed: category changed from ' + (previous.issue_category.getDisplayValue() || 'none') +
+               ' to ' + (current.issue_category.getDisplayValue() || 'none') + '. Now with ' + groupName + '.';
+    }
+
+        current.work_notes = note;
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 11:19:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>36fc40f4f10913107f44b2d11cb8de0e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>SF - Auto-route by category</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_script_36fc40f4f10913107f44b2d11cb8de0e</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-12 15:47:18</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=36fc40f4f10913107f44b2d11cb8de0e"/>
+</record_update>

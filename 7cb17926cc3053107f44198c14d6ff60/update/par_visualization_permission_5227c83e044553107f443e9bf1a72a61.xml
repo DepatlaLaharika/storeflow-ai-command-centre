@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="par_visualization_permission">
+    <par_visualization_permission action="INSERT_OR_UPDATE">
+        <can_share>true</can_share>
+        <component display_value="SF - Open Issues By Region">82278cfa044553107f443e9bf1a72a81</component>
+        <group/>
+        <owner>true</owner>
+        <role/>
+        <sys_class_name>par_visualization_permission</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-12 16:00:48</sys_created_on>
+        <sys_id>5227c83e044553107f443e9bf1a72a61</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>82278cfa044553107f443e9bf1a72a81</sys_name>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>par_visualization_permission_5227c83e044553107f443e9bf1a72a61</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-12 16:00:48</sys_updated_on>
+        <user display_value="StoreFlowCommandCentre StoreFlowCommandCentre">48eb5428118513107f44f193c08be3dd</user>
+        <write>true</write>
+    </par_visualization_permission>
+</record_update>

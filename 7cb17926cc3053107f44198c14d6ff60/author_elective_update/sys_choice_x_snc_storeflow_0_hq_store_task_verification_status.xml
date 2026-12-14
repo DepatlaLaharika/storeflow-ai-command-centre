@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="verification_status" table="x_snc_storeflow_0_hq_store_task" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>verification_status</element>
+            <name>x_snc_storeflow_0_hq_store_task</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>Laharika2</sys_created_by>
+            <sys_created_on>2026-12-05 21:23:50</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>verification_status</sys_name>
+            <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+            <sys_update_name>sys_choice_x_snc_storeflow_0_hq_store_task_verification_status</sys_update_name>
+            <sys_updated_by>Laharika2</sys_updated_by>
+            <sys_updated_on>2026-12-05 21:23:50</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>verification_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Not Submitted</label>
+            <language>en</language>
+            <name>x_snc_storeflow_0_hq_store_task</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>Laharika2</sys_created_by>
+            <sys_created_on>2026-12-05 21:23:50</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Laharika2</sys_updated_by>
+            <sys_updated_on>2026-12-05 21:23:50</sys_updated_on>
+            <value>not_submitted</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>verification_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Submitted</label>
+            <language>en</language>
+            <name>x_snc_storeflow_0_hq_store_task</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>Laharika2</sys_created_by>
+            <sys_created_on>2026-12-05 21:23:50</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Laharika2</sys_updated_by>
+            <sys_updated_on>2026-12-05 21:23:50</sys_updated_on>
+            <value>submitted</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>verification_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Approved</label>
+            <language>en</language>
+            <name>x_snc_storeflow_0_hq_store_task</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>Laharika2</sys_created_by>
+            <sys_created_on>2026-12-05 21:23:50</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Laharika2</sys_updated_by>
+            <sys_updated_on>2026-12-05 21:23:50</sys_updated_on>
+            <value>approved</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>verification_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Correction Needed</label>
+            <language>en</language>
+            <name>x_snc_storeflow_0_hq_store_task</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>Laharika2</sys_created_by>
+            <sys_created_on>2026-12-05 21:23:50</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Laharika2</sys_updated_by>
+            <sys_updated_on>2026-12-05 21:23:50</sys_updated_on>
+            <value>correction_needed</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

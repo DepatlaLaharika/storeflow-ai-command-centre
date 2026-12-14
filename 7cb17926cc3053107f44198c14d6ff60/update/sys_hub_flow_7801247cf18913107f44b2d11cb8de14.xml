@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=506000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>sf__autoclose_resolved_issues</internal_name>
+        <label_cache>[]</label_cache>
+        <master_snapshot>d0f2a070f1c913107f44b2d11cb8de9d</master_snapshot>
+        <master_snapshot_digest/>
+        <name>SF - Auto-close resolved issues</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>e8f2a070f1c913107f44b2d11cb8deb3</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 12:45:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7801247cf18913107f44b2d11cb8de14</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>SF - Auto-close resolved issues</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_hub_flow_7801247cf18913107f44b2d11cb8de14</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 12:54:21</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>38f2e070f1c913107f44b2d11cb8de1f</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=7801247cf18913107f44b2d11cb8de14"/>
+    <sys_variable_value action="delete_multiple" query="document_key=7801247cf18913107f44b2d11cb8de14"/>
+    <sys_flow_timer_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <day_of_month>1</day_of_month>
+        <day_of_week/>
+        <name/>
+        <published_version/>
+        <run_period/>
+        <run_start>2026-12-06 12:54:21</run_start>
+        <sys_class_name>sys_flow_timer_trigger</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 12:54:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e8f2a070f1c913107f44b2d11cb8deb3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 12:54:21</sys_updated_on>
+        <time>1970-01-01 01:00:00</time>
+        <timer_type>11</timer_type>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+    </sys_flow_timer_trigger>
+    <sys_flow_trigger_auto_script action="delete_multiple" query="name=Trigger:e8f2a070f1c913107f44b2d11cb8deb3^sys_idNOT INe0f2a070f1c913107f44b2d11cb8deb4"/>
+    <sys_flow_trigger_auto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>Trigger:e8f2a070f1c913107f44b2d11cb8deb3</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="StoreFlowCommandCentre StoreFlowCommandCentre">48eb5428118513107f44f193c08be3dd</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek/>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period/>
+        <run_start>2026-12-06 12:54:21</run_start>
+        <run_time>1970-01-01 01:00:00</run_time>
+        <run_type>daily</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[sn_flow_trigger.FlowTriggerAPI.fireTimerTrigger('e8f2a070f1c913107f44b2d11cb8deb3');]]></script>
+        <sys_class_name>sys_flow_trigger_auto_script</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 12:54:21</sys_created_on>
+        <sys_id>e0f2a070f1c913107f44b2d11cb8deb4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 12:54:21</sys_updated_on>
+        <time_zone/>
+        <trigger display_value="">e8f2a070f1c913107f44b2d11cb8deb3</trigger>
+        <upgrade_safe>true</upgrade_safe>
+    </sys_flow_trigger_auto_script>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=7801247cf18913107f44b2d11cb8de14"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=7801247cf18913107f44b2d11cb8de14"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=7801247cf18913107f44b2d11cb8de14^sys_idNOT IN3801247cf18913107f44b2d11cb8de15"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>7801247cf18913107f44b2d11cb8de14</id>
+        <name>SF - Auto-close resolved issues</name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 12:45:54</sys_created_on>
+        <sys_id>3801247cf18913107f44b2d11cb8de15</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 12:45:54</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=3801247cf18913107f44b2d11cb8de15"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=7801247cf18913107f44b2d11cb8de14"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=7801247cf18913107f44b2d11cb8de14"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7801247cf18913107f44b2d11cb8de14"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=7801247cf18913107f44b2d11cb8de14^sys_idNOT INb811a87cf18913107f44b2d11cb8de78"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="SF - Auto-close resolved issues">7801247cf18913107f44b2d11cb8de14</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 12:46:10</sys_created_on>
+        <sys_id>b811a87cf18913107f44b2d11cb8de78</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 12:54:20</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/21Sy27bMBD8lYJnV6DspA/dAgQGemgCNEYuQSCsyJVNYPkoRTlRg/x7lxJjtE4EXji7Ozsz4sOLIOiQRCN2xqJYCeMSRge0mwIyuiejsU1LzYLTkHycRJPiiCvRR293aANB4uYeaGDQR41RNLWUK3EEGvFuGn5o5mIGBzazFr65ytf6+1f5WdZ8Psm6kZIPV9XBkI7oRPPwuBIBIs+mzPxyVkostT23kRduQF+gVlJt1vxJuf52UXdfNl291htAvOS+s7H/9aUPMvjXHT4ndBr1yfq7gCKCvnU0nToOnO8ShYXnwfzBQhWxRzakcCmerq02A8c7LbA6eKPwNiTj3YIk6KjMKE+jdTeLA75r7GGkdF9CZmQcmA9D1pxVFEn93cE//XpbuDVuNliK5BXQ6QYpRdONCYf8F5DQMlFrIQTj9m2I/mjmYdZiqzm2qif/xEsHs3cVqCy84oig2jJ+PcP3EE128ZNpePh1dt/+HvPexUdR3C6muaGEsjVI5WENKpqQrnjB8e0lvj7+BSU+CU7eAgAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=7801247cf18913107f44b2d11cb8de14^sys_idNOT IN909128bcf18913107f44b2d11cb8de50"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Multiple Records">9daf2a72c75100105312134c95c26073</action_type>
+        <action_type_parent display_value="Update Multiple Records">c40e2632c75100105312134c95c260f6</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9daf2a72c75100105312134c95c26073</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SF - Auto-close resolved issues">7801247cf18913107f44b2d11cb8de14</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 12:48:20</sys_created_on>
+        <sys_id>909128bcf18913107f44b2d11cb8de50</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-08 07:40:27</sys_updated_on>
+        <ui_id>31375805-f6c8-45e1-955b-6d4270f91591</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY227bOBD9FUHPlpeSKFrKU4KkAQJkG6Dx5qXbCiNeYqGy6EpUEjfIvy+piy1fktpdx0B336zhkDxzNGdm5M/PdsrsEztgIDwYeXQUuAi5KPBdz/UxjQLqETTC9sDOYcq1p4Ik43H9MLAfIKuM8SkucxqXShZcZPIxRs3vOC3LyvixtJxlML9r3W/NonXVLtJJmrGC5/bJ5y8DewaFPlvxwj55XlvaFWkGCc+069hAfQW5ms+22q77e62PzYIsmMHjDmz+pHjOuAYiICv5wJ5CzkCHM7dPVFFpQ8GB3eTZfOExSXOlD7SN71OZ/tDXhsj4Ca4jo7xZWzzGLVeNWVyAglt9MlVV0brSiUwpLxtOGBdQZeq8b2scbmYqlXmzpQ6z3S2zapp/bCixFwd0r0ZbqlKD4DMTp0HehiFuJ/LxU4fyMs1rStrFTFLIFk+gVJEmlTJ4nu0qHW/hurFuZZtnfKpvjqcwm6X5fTwr5ENa36bBT4f3mX4Y1mnGeJne50OgJtKhfg8wvNT2i9p8B0Vqjv1TH6M3myv/ytPvFb8yaYQT5IckwY4QEXawT10nwgQ7SQCI8VESiMS3XwZ2OS/PMyjLJWH6TcXfKxNuQ19LVNxwbbbQIp2pMw3qgbecvAxanbHozeyFZbZSmbPUxFX2dFYqUPzvCiGfka8aWlzNdNSc6cs/fbg+G1/dfbgenzKYS/HI+bdTuJen3qb+fvWY/ZS6Q6ydUs/7wW4joJXrhu162wGtXL1DyRUj9DsJtgns3+t1hexVva7QfRS9Rj7CyCWJk4SR72BMmQM0ACcMAVHfj5KEkV/Qa68m/US50ZvZHHrLxBUpz1hcS/YV7fpfH2XxLc6lpryxnFVKOjSTJWdWMrfqBmmoObEKXsrsQZuFLKyp6ZtqArnlWVqepfWYqomVS0tUhZrwwjLUPqRqPnxT9Me5f79qsQO/XbW4NASXrxLetXY+1eEr3iyst/d20bprF9ua4R+qZpDg/1k0Nlhfa/TrvB+leFA3xC5ikeMyN3SwC7rPExHq3j9iHkkowzh81+LBkQiDCHRye95mcqPRMpdLWai4eXu92rGp5r31tQOETl83Rgu6DLyGqhVYI7sts3Otz7XZGb8trNbynxueDyWrFa5XJbXC9nFm55AGkfCpg4kbmV7sOrr9ho5LCaEjxl0hkneVE7ydy2wtcet87TViY4OSbooKLCWtH3tLawc4nbRu9d3WuMGzBWI35tY5uD7idsZWUcHBFOV7h1HU8yLMBZFbOG/hI/M2O/8fxh/W/XWK9ja4L9sUu9ed7r53ei+bFcHfqyT0k61ZuXgl597rs3uRTGsjfGc+zvjOQ6JHeHBcn0amAyM9vkfCIYiSBJIwJAy/w+c28UYEJRFoZQLeUCYESxXG9T9YTOqTBaSZPj7mRSGLXn6gzYJR37Z3vdgBVZekFzI3A7o3UpaBZcnc6mD9HHhbTRIpMw75WjkZ6870x2WLv013crCSgn+nJn0wqS2ZXpt6+1wfRW9kFISEe+B4WH8kY51hTsIpdXTa+YKgyEWee0C9ffkHL/Eec0gWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=909128bcf18913107f44b2d11cb8de50"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=7801247cf18913107f44b2d11cb8de14"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=7801247cf18913107f44b2d11cb8de14"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=7801247cf18913107f44b2d11cb8de14"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=7801247cf18913107f44b2d11cb8de14"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_7801247cf18913107f44b2d11cb8de14"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_7801247cf18913107f44b2d11cb8de14"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>sf__autoclose_resolved_issues</internal_name>
+        <label_cache>[]</label_cache>
+        <master>true</master>
+        <name>SF - Auto-close resolved issues</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="SF - Auto-close resolved issues">7801247cf18913107f44b2d11cb8de14</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 12:54:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d0f2a070f1c913107f44b2d11cb8de9d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 12:54:20</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=d0f2a070f1c913107f44b2d11cb8de9d"/>
+    <sys_variable_value action="delete_multiple" query="document_key=d0f2a070f1c913107f44b2d11cb8de9d"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=d0f2a070f1c913107f44b2d11cb8de9d"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=d0f2a070f1c913107f44b2d11cb8de9d^sys_idNOT IN10f2a070f1c913107f44b2d11cb8de9e"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>d0f2a070f1c913107f44b2d11cb8de9d</id>
+        <name>SF - Auto-close resolved issues</name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 12:54:20</sys_created_on>
+        <sys_id>10f2a070f1c913107f44b2d11cb8de9e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 12:54:20</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=10f2a070f1c913107f44b2d11cb8de9e"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=d0f2a070f1c913107f44b2d11cb8de9d"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=d0f2a070f1c913107f44b2d11cb8de9d"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d0f2a070f1c913107f44b2d11cb8de9d"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=d0f2a070f1c913107f44b2d11cb8de9d^sys_idNOT IN98f2a070f1c913107f44b2d11cb8dea7"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="SF - Auto-close resolved issues">d0f2a070f1c913107f44b2d11cb8de9d</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 12:54:20</sys_created_on>
+        <sys_id>98f2a070f1c913107f44b2d11cb8dea7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 12:54:20</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/21Sy27bMBD8lYJnV6DspA/dAgQGemgCNEYuQSCsyJVNYPkoRTlRg/x7lxJjtE4EXji7Ozsz4sOLIOiQRCN2xqJYCeMSRge0mwIyuiejsU1LzYLTkHycRJPiiCvRR293aANB4uYeaGDQR41RNLWUK3EEGvFuGn5o5mIGBzazFr65ytf6+1f5WdZ8Psm6kZIPV9XBkI7oRPPwuBIBIs+mzPxyVkostT23kRduQF+gVlJt1vxJuf52UXdfNl291htAvOS+s7H/9aUPMvjXHT4ndBr1yfq7gCKCvnU0nToOnO8ShYXnwfzBQhWxRzakcCmerq02A8c7LbA6eKPwNiTj3YIk6KjMKE+jdTeLA75r7GGkdF9CZmQcmA9D1pxVFEn93cE//XpbuDVuNliK5BXQ6QYpRdONCYf8F5DQMlFrIQTj9m2I/mjmYdZiqzm2qif/xEsHs3cVqCy84oig2jJ+PcP3EE128ZNpePh1dt/+HvPexUdR3C6muaGEsjVI5WENKpqQrnjB8e0lvj7+BSU+CU7eAgAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=d0f2a070f1c913107f44b2d11cb8de9d^sys_idNOT IN98f2a070f1c913107f44b2d11cb8dea6"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Multiple Records">9daf2a72c75100105312134c95c26073</action_type>
+        <action_type_parent display_value="Update Multiple Records">c40e2632c75100105312134c95c260f6</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9daf2a72c75100105312134c95c26073</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SF - Auto-close resolved issues">d0f2a070f1c913107f44b2d11cb8de9d</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 12:54:20</sys_created_on>
+        <sys_id>98f2a070f1c913107f44b2d11cb8dea6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 12:54:20</sys_updated_on>
+        <ui_id>31375805-f6c8-45e1-955b-6d4270f91591</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY227bOBD9FUHPlpeSKFrKU4KkAQJkG6Dx5qXbCiNeYqGy6EpUEjfIvy+piy1fktpdx0B336zhkDxzNGdm5M/PdsrsEztgIDwYeXQUuAi5KPBdz/UxjQLqETTC9sDOYcq1p4Ik43H9MLAfIKuM8SkucxqXShZcZPIxRs3vOC3LyvixtJxlML9r3W/NonXVLtJJmrGC5/bJ5y8DewaFPlvxwj55XlvaFWkGCc+069hAfQW5ms+22q77e62PzYIsmMHjDmz+pHjOuAYiICv5wJ5CzkCHM7dPVFFpQ8GB3eTZfOExSXOlD7SN71OZ/tDXhsj4Ca4jo7xZWzzGLVeNWVyAglt9MlVV0brSiUwpLxtOGBdQZeq8b2scbmYqlXmzpQ6z3S2zapp/bCixFwd0r0ZbqlKD4DMTp0HehiFuJ/LxU4fyMs1rStrFTFLIFk+gVJEmlTJ4nu0qHW/hurFuZZtnfKpvjqcwm6X5fTwr5ENa36bBT4f3mX4Y1mnGeJne50OgJtKhfg8wvNT2i9p8B0Vqjv1TH6M3myv/ytPvFb8yaYQT5IckwY4QEXawT10nwgQ7SQCI8VESiMS3XwZ2OS/PMyjLJWH6TcXfKxNuQ19LVNxwbbbQIp2pMw3qgbecvAxanbHozeyFZbZSmbPUxFX2dFYqUPzvCiGfka8aWlzNdNSc6cs/fbg+G1/dfbgenzKYS/HI+bdTuJen3qb+fvWY/ZS6Q6ydUs/7wW4joJXrhu162wGtXL1DyRUj9DsJtgns3+t1hexVva7QfRS9Rj7CyCWJk4SR72BMmQM0ACcMAVHfj5KEkV/Qa68m/US50ZvZHHrLxBUpz1hcS/YV7fpfH2XxLc6lpryxnFVKOjSTJWdWMrfqBmmoObEKXsrsQZuFLKyp6ZtqArnlWVqepfWYqomVS0tUhZrwwjLUPqRqPnxT9Me5f79qsQO/XbW4NASXrxLetXY+1eEr3iyst/d20bprF9ua4R+qZpDg/1k0Nlhfa/TrvB+leFA3xC5ikeMyN3SwC7rPExHq3j9iHkkowzh81+LBkQiDCHRye95mcqPRMpdLWai4eXu92rGp5r31tQOETl83Rgu6DLyGqhVYI7sts3Otz7XZGb8trNbynxueDyWrFa5XJbXC9nFm55AGkfCpg4kbmV7sOrr9ho5LCaEjxl0hkneVE7ydy2wtcet87TViY4OSbooKLCWtH3tLawc4nbRu9d3WuMGzBWI35tY5uD7idsZWUcHBFOV7h1HU8yLMBZFbOG/hI/M2O/8fxh/W/XWK9ja4L9sUu9ed7r53ei+bFcHfqyT0k61ZuXgl597rs3uRTGsjfGc+zvjOQ6JHeHBcn0amAyM9vkfCIYiSBJIwJAy/w+c28UYEJRFoZQLeUCYESxXG9T9YTOqTBaSZPj7mRSGLXn6gzYJR37Z3vdgBVZekFzI3A7o3UpaBZcnc6mD9HHhbTRIpMw75WjkZ6870x2WLv013crCSgn+nJn0wqS2ZXpt6+1wfRW9kFISEe+B4WH8kY51hTsIpdXTa+YKgyEWee0C9ffkHL/Eec0gWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=98f2a070f1c913107f44b2d11cb8dea6"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=d0f2a070f1c913107f44b2d11cb8de9d"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=d0f2a070f1c913107f44b2d11cb8de9d"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=d0f2a070f1c913107f44b2d11cb8de9d"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=d0f2a070f1c913107f44b2d11cb8de9d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_d0f2a070f1c913107f44b2d11cb8de9d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_d0f2a070f1c913107f44b2d11cb8de9d"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>7801247cf18913107f44b2d11cb8de14</sys_id>
+        <latest_snapshot>d0f2a070f1c913107f44b2d11cb8de9d</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-hotfix1-06-18-2026_06-19-2026_0938.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=7801247cf18913107f44b2d11cb8de14^sys_idNOT INe4f2a070f1c913107f44b2d11cb8deb6"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"e4f2a070f1c913107f44b2d11cb8deb6","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>7801247cf18913107f44b2d11cb8de14</plan_id>
+        <snapshot>a54ee191114113107f4489938173eda7</snapshot>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 12:54:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e4f2a070f1c913107f44b2d11cb8deb6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 12:54:21</sys_updated_on>
+        <trigger display_value="">e8f2a070f1c913107f44b2d11cb8deb3</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=7801247cf18913107f44b2d11cb8de14"/>
+</record_update>

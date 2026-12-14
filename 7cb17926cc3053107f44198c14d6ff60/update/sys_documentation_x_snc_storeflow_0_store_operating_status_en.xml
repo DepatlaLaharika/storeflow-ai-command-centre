@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="operating_status" label="Operating Status" language="en" table="x_snc_storeflow_0_store">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>operating_status</element>
+            <help/>
+            <hint/>
+            <label>Operating Status</label>
+            <language>en</language>
+            <name>x_snc_storeflow_0_store</name>
+            <plural>Operating Status</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-05 17:02:12</sys_created_on>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_name>Operating Status</sys_name>
+            <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_storeflow_0_store_operating_status_en</sys_update_name>
+            <sys_updated_by>Laharika2</sys_updated_by>
+            <sys_updated_on>2026-12-05 18:24:48</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

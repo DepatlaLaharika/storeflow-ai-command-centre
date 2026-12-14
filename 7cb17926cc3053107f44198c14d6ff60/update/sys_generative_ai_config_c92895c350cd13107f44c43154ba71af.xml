@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_generative_ai_config">
+    <sys_generative_ai_config action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <additional_configurations>{"skill_config_id":"092895c350cd13107f44c43154ba71e7"}</additional_configurations>
+        <ai_suggested>false</ai_suggested>
+        <definition>b02895c350cd13107f44c43154ba7193</definition>
+        <definition_table>sys_one_extend_capability_definition</definition_table>
+        <documentation/>
+        <max_tokens>500</max_tokens>
+        <min_word_count>-1</min_word_count>
+        <model>llm_generic_small</model>
+        <name>Incident Summarization</name>
+        <parent/>
+        <prompt>You are the StoreFlow AI Triage assistant for a retail chain. A store employee reported an issue.
+Use only the facts below. If a fact is missing, write "Not provided". Never invent details.
+
+Store:  {{storename}} 
+Issue category:  {{issuecategory}} 
+Affected asset:  {{affectedasset}} 
+Business impact:  {{businessimpact}} 
+Repeat failure:  {{repeatfailure}} 
+Self help already tried:  {{selfhelptried}} 
+What was reported:  {{shortdescription}} 
+
+Support groups:
+- POS and printer issues go to IT - Store Systems.
+- Refrigeration and equipment issues go to Facilities - Store Maintenance.
+- Stock out and planogram issues go to Merchandising - HQ.
+- Anything else goes to Store Operations Triage.
+
+Priority rules:
+- 1 - Critical: checkout blocked, food safety at risk, or the whole store affected.
+- 2 - High: one till or one key asset down with a workaround.
+- 3 - Moderate: reduced service, no direct customer impact.
+- 4 - Low: cosmetic or planned work.
+- A repeat failure raises the priority by one level, except it cannot go above 1.
+
+Reply in exactly these lines, plain text, no markdown, under 110 words in total:
+
+Summary: &lt;one sentence for a regional manager&gt;
+Priority: &lt;1 - Critical, 2 - High, 3 - Moderate or 4 - Low&gt; - &lt;short reason&gt;
+Route to: &lt;one support group from the list&gt;
+Safety: &lt;one safety instruction for the store staff, or "None needed"&gt;
+Next steps:
+1. &lt;what store staff should do now, skip anything already tried&gt;
+2. &lt;second step&gt;
+3. &lt;when to escalate and what to tell the support team&gt;</prompt>
+        <prompt_template_role>user</prompt_template_role>
+        <provider_company/>
+        <request_tokens>32018</request_tokens>
+        <show_in_prompt_library>true</show_in_prompt_library>
+        <state>published</state>
+        <structured_output_enabled>false</structured_output_enabled>
+        <structured_output_schema/>
+        <sys_class_name>sys_generative_ai_config</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-13 16:33:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c92895c350cd13107f44c43154ba71af</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>b02895c350cd13107f44c43154ba7193</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_generative_ai_config_c92895c350cd13107f44c43154ba71af</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-13 17:14:33</sys_updated_on>
+        <temperature>0.2</temperature>
+        <thinking_tokens>0</thinking_tokens>
+        <version>1</version>
+    </sys_generative_ai_config>
+</record_update>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>review_comments</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-12 14:39:51</sys_created_on>
+        <sys_id>5a84b3e604c153107f443e9bf1a72aa0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>review_comments</sys_name>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_ui_policy_action_5a84b3e604c153107f443e9bf1a72aa0</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-12 14:39:51</sys_updated_on>
+        <table>x_snc_storeflow_0_hq_store_task</table>
+        <ui_policy display_value="SF - Review comments required on correction">acd3b36604c153107f443e9bf1a72aaa</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=5a84b3e604c153107f443e9bf1a72aa0"/>
+</record_update>

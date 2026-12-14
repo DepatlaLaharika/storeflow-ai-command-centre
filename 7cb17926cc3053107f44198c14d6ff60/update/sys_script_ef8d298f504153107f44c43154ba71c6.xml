@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_snc_storeflow_0_store_issue</collection>
+        <condition/>
+        <description>Runs the StoreFlow Issue Triage skill on each new issue. Rule-based routing stays as the safety net.</description>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>AI Triage on creation</name>
+        <order>500</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+  if (current.getValue('ai_triage')) return;
+  var capabilityId = '282895c350cd13107f44c43154ba7183';
+  var configId = '092895c350cd13107f44c43154ba71e7';
+  var v = {
+    storeName: current.store.getDisplayValue() || 'Unknown store',
+    issueCategory: current.issue_category.getDisplayValue() || 'Other',
+    affectedAsset: current.affected_asset.getDisplayValue() || 'Not specified',
+    businessImpact: current.business_impact.getDisplayValue() || 'Not specified',
+    repeatFailure: current.repeat_failure == true ? 'Yes' : 'No',
+    selfHelpTried: current.self_help_tried == true ? 'Yes' : 'No',
+    shortDescription: current.short_description.toString() || 'No description'
+  };
+  var payload = {};
+  for (var k in v) { payload[k] = v[k]; payload[k.toLowerCase()] = v[k]; }
+  var request = { executionRequests: [{ payload: payload, capabilityId: capabilityId, meta: { skillConfigId: configId } }], mode: 'sync' };
+  try {
+    var res = sn_one_extend.OneExtendUtil.execute(request);
+    var out = JSON.parse(res['capabilities'][capabilityId]['response']).model_output;
+    current.setValue('ai_triage', out);
+    current.setValue('ai_triage_time', new GlideDateTime().getValue());
+    current.setWorkflow(false);
+    current.update();
+  } catch (e) {
+    gs.error('StoreFlow AI auto triage failed for ' + current.getValue('number') + ': ' + e);
+  }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-13 18:06:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ef8d298f504153107f44c43154ba71c6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AI Triage on creation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_script_ef8d298f504153107f44c43154ba71c6</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-13 18:06:40</sys_updated_on>
+        <template/>
+        <when>async</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=ef8d298f504153107f44c43154ba71c6"/>
+</record_update>

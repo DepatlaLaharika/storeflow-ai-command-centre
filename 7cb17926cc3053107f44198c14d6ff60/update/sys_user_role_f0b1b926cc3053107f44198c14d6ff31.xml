@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Manages their store's issues and completes HQ tasks with evidence</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>w9/GG6VSP3I6S5GRSmJrExLpaDr3YDMtrfbRqs+S9MU=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_storeflow_0.store_manager</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>store_manager</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-29 18:52:07</sys_created_on>
+        <sys_id>f0b1b926cc3053107f44198c14d6ff31</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_storeflow_0.store_manager</sys_name>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_user_role_f0b1b926cc3053107f44198c14d6ff31</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 18:52:07</sys_updated_on>
+    </sys_user_role>
+</record_update>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_snc_storeflow_0_store_issue">x_snc_storeflow_0_store_issue</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>SIS</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-05 19:50:44</sys_created_on>
+        <sys_id>8ea8b4a4114d13107f44f193c08be3b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SIS</sys_name>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_number_8ea8b4a4114d13107f44f193c08be3b3</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-05 19:50:44</sys_updated_on>
+    </sys_number>
+</record_update>

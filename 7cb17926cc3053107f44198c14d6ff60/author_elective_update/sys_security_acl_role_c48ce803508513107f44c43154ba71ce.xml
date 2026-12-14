@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-13 13:22:26</sys_created_on>
+        <sys_id>c48ce803508513107f44c43154ba71ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_storeflow_0_hq_store_task.verification_status.x_snc_storeflow_0.store_manager</sys_name>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_security_acl display_value="x_snc_storeflow_0_hq_store_task.verification_status">eb7ce803508513107f44c43154ba7132</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_c48ce803508513107f44c43154ba71ce</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-13 13:22:26</sys_updated_on>
+        <sys_user_role display_value="x_snc_storeflow_0.store_manager" name="x_snc_storeflow_0.store_manager">f0b1b926cc3053107f44198c14d6ff31</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</application>
+        <file_path/>
+        <instance_id>6505706197b0175007d2fd81c153af67</instance_id>
+        <instance_name>sya-nov-3729-0007</instance_name>
+        <name>sys_security_acl_role_c48ce803508513107f44c43154ba71ce</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>Laharika2</sys_created_by><sys_created_on>2026-12-13 13:22:26</sys_created_on><sys_id>c48ce803508513107f44c43154ba71ce</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_storeflow_0_hq_store_task.verification_status.x_snc_storeflow_0.store_manager</sys_name><sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package><sys_policy/><sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope><sys_security_acl display_value="x_snc_storeflow_0_hq_store_task.verification_status">eb7ce803508513107f44c43154ba7132</sys_security_acl><sys_update_name>sys_security_acl_role_c48ce803508513107f44c43154ba71ce</sys_update_name><sys_updated_by>Laharika2</sys_updated_by><sys_updated_on>2026-12-13 13:22:26</sys_updated_on><sys_user_role display_value="x_snc_storeflow_0.store_manager" name="x_snc_storeflow_0.store_manager">f0b1b926cc3053107f44198c14d6ff31</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>693461795</payload_hash>
+        <record_name>x_snc_storeflow_0_hq_store_task.verification_status.x_snc_storeflow_0.store_manager</record_name>
+        <reverted_from/>
+        <source>f0b1b926cc3053107f44198c14d6ff06</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-13 13:22:26</sys_created_on>
+        <sys_id>cc8ce803508513107f44c43154ba71e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a26f91a7ab0000001</sys_recorded_at>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-13 13:22:26</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>cc8ce803a9851310ada5ab5c6f3cb4e6</update_guid>
+        <update_guid_history>cc8ce803a9851310ada5ab5c6f3cb4e6:693461795</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_snc_storeflow_0_hq_store_task.verification_status.x_snc_storeflow_0.store_mana">ca744dd739c513107f4446b2de20fa3f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-14 09:45:38</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>1cdbd71c8b7143c0abf6dac870b48400</sys_id>
+        <sys_metadata>c48ce803508513107f44c43154ba71ce</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_storeflow_0_hq_store_task.verification_status.x_snc_storeflow_0.store_manager</sys_name>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_parent display_value="x_snc_storeflow_0_hq_store_task.verification_status">eb7ce803508513107f44c43154ba7132</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_scope_delete display_value="">3f4c4e57fcde4fb7a6d0fad5977d7c11</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_c48ce803508513107f44c43154ba71ce</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_c48ce803508513107f44c43154ba71ce">cc8ce803508513107f44c43154ba71e7</sys_update_version>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-14 09:45:38</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_agent_access_role_mapping">
+    <sys_agent_access_role_mapping action="INSERT_OR_UPDATE">
+        <agent_access_config display_value="StoreFlow Issue Triage">1628d5c350cd13107f44c43154ba71ab</agent_access_config>
+        <role display_value="x_snc_storeflow_0.user" name="x_snc_storeflow_0.user">81b1b926cc3053107f44198c14d6ff5e</role>
+        <sys_class_name>sys_agent_access_role_mapping</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-13 16:33:11</sys_created_on>
+        <sys_id>1e28d5c350cd13107f44c43154ba71af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>StoreFlow Issue Triage.x_snc_storeflow_0.user</sys_name>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_agent_access_role_mapping_1e28d5c350cd13107f44c43154ba71af</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-13 16:33:11</sys_updated_on>
+    </sys_agent_access_role_mapping>
+</record_update>

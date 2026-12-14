@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="054630a0114d13107f44f193c08be37c" extends="task" label="Store Issue" max_length="40" name="x_snc_storeflow_0_store_issue" type="collection">
+        <element choice="1" label="Business Impact" max_length="40" name="business_impact" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Checkout Blocked" sequence="0" value="checkout_blocked"/>
+                <element inactive_on_update="false" label="Partial Disruption" sequence="2" value="partial_disruption"/>
+                <element inactive_on_update="false" label="Minor" sequence="3" value="minor"/>
+                <element inactive_on_update="false" label="Inventory at Risk" sequence="1" value="inventory_at_risk"/>
+            </choice>
+        </element>
+        <element label="Resolution Notes" max_length="4000" name="resolution_notes" type="string"/>
+        <element choice="1" label="Region" max_length="40" name="region" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="East" sequence="2" value="east"/>
+                <element inactive_on_update="false" label="South" sequence="1" value="south"/>
+                <element inactive_on_update="false" label="North" sequence="0" value="north"/>
+                <element inactive_on_update="false" label="West" sequence="3" value="west"/>
+            </choice>
+        </element>
+        <element label="Store" mandatory="true" max_length="32" name="store" reference="x_snc_storeflow_0_store" type="reference"/>
+        <element label="Self Help Tried" max_length="40" name="self_help_tried" type="boolean"/>
+        <element label="AI Triage" max_length="4000" name="ai_triage" read_only="true" read_only_option="display_read_only" type="string"/>
+        <element label="Repeat Failure" max_length="40" name="repeat_failure" type="boolean"/>
+        <element label="Priority Reason" max_length="255" name="priority_reason" type="string"/>
+        <element label="Affected Asset" max_length="32" name="affected_asset" reference="x_snc_storeflow_0_store_asset" type="reference"/>
+        <element choice="1" label="Resolution Code" max_length="40" name="resolution_code" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Fixed Onsite" sequence="0" value="fixed_onsite"/>
+                <element inactive_on_update="false" label="Vendor Visit" sequence="2" value=" vendor_visit"/>
+                <element inactive_on_update="false" label="Duplicate" sequence="4" value="duplicate"/>
+                <element inactive_on_update="false" label="Part Replaced" sequence="1" value="part_replaced"/>
+                <element inactive_on_update="false" label="User Guidance" sequence="3" value="user_guidance"/>
+            </choice>
+        </element>
+        <element label="AI Triage Time" max_length="40" name="ai_triage_time" read_only="true" read_only_option="display_read_only" type="glide_date_time"/>
+        <element choice="1" label="Issue Category" max_length="40" name="issue_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Other Equipment" sequence="5" value="equipment"/>
+                <element inactive_on_update="false" label="Stock Out" sequence="3" value="stock_out"/>
+                <element inactive_on_update="false" label="Receipt Printer" sequence="1" value="printer"/>
+                <element inactive_on_update="false" label="Planogram" sequence="4" value="planogram"/>
+                <element inactive_on_update="false" label="Refrigeration" sequence="2" value="refrigeration"/>
+                <element inactive_on_update="false" label="Other" sequence="6" value="other"/>
+                <element inactive_on_update="false" label="POS / Billing" sequence="0" value="pos"/>
+            </choice>
+        </element>
+        <element label="SLA Breached" max_length="40" name="sla_breached" type="boolean"/>
+    </element>
+</database>

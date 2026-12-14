@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Allow read for name in sys_user, for users with roles (x_snc_storeflow_0.regional_manager, x_snc_storeflow_0.hq_admin, x_snc_storeflow_0.resolver, x_snc_storeflow_0.store_manager).</description>
+        <local_or_existing>Existing</local_or_existing>
+        <name>sys_user.name</name>
+        <operation display_value="read">read</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-14 07:50:43</sys_created_on>
+        <sys_id>2e2a281f394113107f4446b2de20fab3</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>sys_user.name</sys_name>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_security_acl_2e2a281f394113107f4446b2de20fab3</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-14 07:50:43</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

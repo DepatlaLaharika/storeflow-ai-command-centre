@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 16:55:43</sys_created_on>
+        <sys_id>1e901c24118113107f44f193c08be3fd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_storeflow_0_store.x_snc_storeflow_0.user</sys_name>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_security_acl display_value="x_snc_storeflow_0_store">96901c24118113107f44f193c08be3e7</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_1e901c24118113107f44f193c08be3fd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 16:55:43</sys_updated_on>
+        <sys_user_role display_value="x_snc_storeflow_0.user" name="x_snc_storeflow_0.user">81b1b926cc3053107f44198c14d6ff5e</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</application>
+        <file_path/>
+        <instance_id>6505706197b0175007d2fd81c153af67</instance_id>
+        <instance_name>sya-nov-3729-0007</instance_name>
+        <name>sys_security_acl_role_1e901c24118113107f44f193c08be3fd</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 16:55:43</sys_created_on><sys_id>1e901c24118113107f44f193c08be3fd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_storeflow_0_store.x_snc_storeflow_0.user</sys_name><sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package><sys_policy/><sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope><sys_security_acl display_value="x_snc_storeflow_0_store">96901c24118113107f44f193c08be3e7</sys_security_acl><sys_update_name>sys_security_acl_role_1e901c24118113107f44f193c08be3fd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 16:55:43</sys_updated_on><sys_user_role display_value="x_snc_storeflow_0.user" name="x_snc_storeflow_0.user">81b1b926cc3053107f44198c14d6ff5e</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>771464880</payload_hash>
+        <record_name>x_snc_storeflow_0_store.x_snc_storeflow_0.user</record_name>
+        <reverted_from/>
+        <source>f0b1b926cc3053107f44198c14d6ff06</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 16:55:44</sys_created_on>
+        <sys_id>ae905c24118113107f44f193c08be315</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a247220ebf0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 16:55:44</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>ae905c246a811310db1d84c69c57a014</update_guid>
+        <update_guid_history>ae905c246a811310db1d84c69c57a014:771464880</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_snc_storeflow_0_store.x_snc_storeflow_0.user">b35c2ccf504513107f44c43154ba71e3</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-13 13:21:52</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>41e3602da5574022b87eb55a701355e4</sys_id>
+        <sys_metadata>1e901c24118113107f44f193c08be3fd</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_storeflow_0_store.x_snc_storeflow_0.user</sys_name>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_parent display_value="x_snc_storeflow_0_store">96901c24118113107f44f193c08be3e7</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_scope_delete display_value="">3f4c4e57fcde4fb7a6d0fad5977d7c11</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_1e901c24118113107f44f193c08be3fd</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_1e901c24118113107f44f193c08be3fd">ae905c24118113107f44f193c08be315</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-13 13:21:52</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

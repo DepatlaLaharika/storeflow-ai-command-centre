@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_snc_storeflow_0_store_issue</collection>
+        <condition>!current.affected_asset.nil() &amp;&amp; (current.operation() == 'insert' || current.state.changes() || current.affected_asset.changes())</condition>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>SF - Update asset status</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+    var asset = new GlideRecord('x_snc_storeflow_0_store_asset');
+    if (!asset.get(current.getValue('affected_asset'))) return;
+    var assetId = asset.getUniqueValue();
+
+    // 1. Failures in the last 30 days (ignores Cancelled)
+    var since = new GlideDateTime();
+    since.addDaysUTC(-30);
+    var ga = new GlideAggregate('x_snc_storeflow_0_store_issue');
+    ga.addQuery('affected_asset', assetId);
+    ga.addQuery('opened_at', '>=', since);
+    ga.addQuery('state', '!=', 7);
+    ga.addAggregate('COUNT');
+    ga.query();
+    var count = ga.next() ? parseInt(ga.getAggregate('COUNT'), 10) : 0;
+    asset.setValue('failures_30_days', count);
+
+    // 2. Status from the open issues on this asset
+    //    Open = not Resolved (6), Closed (3) or Cancelled (7)
+    var inProgress = new GlideRecord('x_snc_storeflow_0_store_issue');
+    inProgress.addQuery('affected_asset', assetId);
+    inProgress.addQuery('state', 2);
+    inProgress.setLimit(1);
+    inProgress.query();
+
+    var anyOpen = new GlideRecord('x_snc_storeflow_0_store_issue');
+    anyOpen.addQuery('affected_asset', assetId);
+    anyOpen.addQuery('state', 'NOT IN', '6,3,7');
+    anyOpen.setLimit(1);
+    anyOpen.query();
+
+    var status = inProgress.hasNext() ? 'under_repair' : (anyOpen.hasNext() ? 'faulty' : 'working');
+    asset.setValue('asset_status', status);
+    asset.update();
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 11:02:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>60850c34f1c513107f44b2d11cb8ded5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SF - Update asset status</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_script_60850c34f1c513107f44b2d11cb8ded5</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 11:02:45</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=60850c34f1c513107f44b2d11cb8ded5"/>
+</record_update>

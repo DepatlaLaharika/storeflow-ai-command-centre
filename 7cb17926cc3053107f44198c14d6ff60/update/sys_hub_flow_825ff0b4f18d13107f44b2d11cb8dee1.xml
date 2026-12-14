@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=8424000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Daily at 08:00: finds overdue open HQ store tasks, emails the store manager (copies the regional manager when 2+ days overdue), logs a work note and stamps Last Reminder so no task is reminded twice on the same day.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>sf__overdue_hq_task_reminder</internal_name>
+        <label_cache>[{"name":"00384a88-0a1c-4349-b8ba-c829d8119c8f.item.assigned_to.email","label":"2 - For Each➛HQ Store Task Record➛Assigned to➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"e5b4ec2c-aabb-4c35-8375-d979a557348d":["ah_to"]}},{"name":"Daily_1.run_start_date_time","label":"Trigger - Run Daily ➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{"b35814ef-ec43-4b52-ac67-ab3bf77b109b":["condition"]},"attributes":{"test_input_hidden":"true"}},{"name":"00384a88-0a1c-4349-b8ba-c829d8119c8f.item.last_reminder","label":"2 - For Each➛HQ Store Task Record➛Last Reminder","reference":"","reference_display":"Last Reminder","type":"glide_date","base_type":"glide_date","parent_table_name":"x_snc_storeflow_0_hq_store_task","column_name":"last_reminder","usedInstances":{"b35814ef-ec43-4b52-ac67-ab3bf77b109b":["condition"]}},{"name":"00384a88-0a1c-4349-b8ba-c829d8119c8f.item","label":"2 - For Each➛HQ Store Task Record","reference":"x_snc_storeflow_0_hq_store_task","reference_display":"HQ Store Task","type":"reference","base_type":"reference","usedInstances":{"e5b4ec2c-aabb-4c35-8375-d979a557348d":["record"],"0a09d757-4e9b-4528-9079-6560590f158b":["record"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"4c28355e-9196-4bca-83cd-503fc7e7a6a3.Records","label":"1 - Look Up Records➛HQ Store Task Records","reference":"x_snc_storeflow_0_hq_store_task","reference_display":"HQ Store Task","type":"records","base_type":"records","usedInstances":{"bcf76425-ecb8-4463-8eef-b48cb38bdbef":["items"],"00384a88-0a1c-4349-b8ba-c829d8119c8f":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>437f95f0f18153107f44b2d11cb8dee3</master_snapshot>
+        <master_snapshot_digest/>
+        <name>SF - Overdue HQ task reminder</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>137fd5f0f18153107f44b2d11cb8de09</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 14:58:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>825ff0b4f18d13107f44b2d11cb8dee1</sys_id>
+        <sys_mod_count>24</sys_mod_count>
+        <sys_name>SF - Overdue HQ task reminder</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_hub_flow_825ff0b4f18d13107f44b2d11cb8dee1</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:52</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>ab7fd5f0f18153107f44b2d11cb8de77</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=825ff0b4f18d13107f44b2d11cb8dee1"/>
+    <sys_variable_value action="delete_multiple" query="document_key=825ff0b4f18d13107f44b2d11cb8dee1"/>
+    <sys_flow_timer_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <day_of_month>1</day_of_month>
+        <day_of_week/>
+        <name/>
+        <published_version/>
+        <run_period/>
+        <run_start>2026-12-06 17:18:52</run_start>
+        <sys_class_name>sys_flow_timer_trigger</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 17:18:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>137fd5f0f18153107f44b2d11cb8de09</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:52</sys_updated_on>
+        <time>1970-01-01 08:00:00</time>
+        <timer_type>11</timer_type>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+    </sys_flow_timer_trigger>
+    <sys_flow_trigger_auto_script action="delete_multiple" query="name=Trigger:137fd5f0f18153107f44b2d11cb8de09^sys_idNOT IN977fd5f0f18153107f44b2d11cb8de09"/>
+    <sys_flow_trigger_auto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>Trigger:137fd5f0f18153107f44b2d11cb8de09</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="StoreFlowCommandCentre StoreFlowCommandCentre">48eb5428118513107f44f193c08be3dd</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek/>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period/>
+        <run_start>2026-12-06 17:18:52</run_start>
+        <run_time>1970-01-01 08:00:00</run_time>
+        <run_type>daily</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[sn_flow_trigger.FlowTriggerAPI.fireTimerTrigger('137fd5f0f18153107f44b2d11cb8de09');]]></script>
+        <sys_class_name>sys_flow_trigger_auto_script</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 17:18:52</sys_created_on>
+        <sys_id>977fd5f0f18153107f44b2d11cb8de09</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:52</sys_updated_on>
+        <time_zone/>
+        <trigger display_value="">137fd5f0f18153107f44b2d11cb8de09</trigger>
+        <upgrade_safe>true</upgrade_safe>
+    </sys_flow_trigger_auto_script>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=825ff0b4f18d13107f44b2d11cb8dee1"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=825ff0b4f18d13107f44b2d11cb8dee1"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=825ff0b4f18d13107f44b2d11cb8dee1^sys_idNOT IN825f78b4f18d13107f44b2d11cb8deaa"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>825ff0b4f18d13107f44b2d11cb8dee1</id>
+        <name>SF - Overdue HQ task reminder</name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 14:58:26</sys_created_on>
+        <sys_id>825f78b4f18d13107f44b2d11cb8deaa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 14:58:26</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=825f78b4f18d13107f44b2d11cb8deaa"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=825ff0b4f18d13107f44b2d11cb8dee1"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=825ff0b4f18d13107f44b2d11cb8dee1"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=825ff0b4f18d13107f44b2d11cb8dee1"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=825ff0b4f18d13107f44b2d11cb8dee1^sys_idNOT IN5bb055f4f10153107f44b2d11cb8de08"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="SF - Overdue HQ task reminder">825ff0b4f18d13107f44b2d11cb8dee1</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 16:14:26</sys_created_on>
+        <sys_id>5bb055f4f10153107f44b2d11cb8de08</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:50</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/21STWvcMBD9K0XnjZF3kzb1rRAWemgDyZJLCGYsjXcFo4/K8iZuyH/vyFaWfFToMm80b9576P5ZEHRIohE7Y1GshHEJowPaTQEZ3ZPR2KalZ8FpSD5OoklxxJXoo7c7tIEg8eMeaGDQR41RNLWUK3EEGvF2Gn5q5mIGBzazFr65y2X9/Zs8kzXfL/KykZIvd9XBkI7oRHP/sBIBIs+mzPz8oWUy+Qb0OWol1WbNR8r15Xndfd109VpvAPGCCT84fa8l/cfvWyf4lNBp1Cebn8KICPra0XR6ceAsF9sWngbzFwtVxB5ZvMKleSpbbQaOclpgdfBG4XVIxrsFSdBRmVGeRut+Lw641tjDSOmuBMrIODAfhqw5qyiS+tuDf7x5Xbg1bjZYmuQV0KmClKLpxoRDThwJLRO1FkIwbt+G6I9mHmYttppjq3ryj7x0MHtXgcrCK44Iqi3jVzN8B9FkF7+YhodfZvftnzHvXXwUxe1imh+UULYGqXyiQUUT0g9ecHz9dS8P/wDP0+DYygIAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=825ff0b4f18d13107f44b2d11cb8dee1^sys_idNOT INda5ad978f14153107f44b2d11cb8deec,36545dbcf10153107f44b2d11cb8de49,31ab913cf14153107f44b2d11cb8de65"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SF - Overdue HQ task reminder">825ff0b4f18d13107f44b2d11cb8dee1</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>b35814ef-ec43-4b52-ac67-ab3bf77b109b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 16:56:24</sys_created_on>
+        <sys_id>da5ad978f14153107f44b2d11cb8deec</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-08 07:40:55</sys_updated_on>
+        <ui_id>e5b4ec2c-aabb-4c35-8375-d979a557348d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1ZW2/bNhT+K4SenNZR5Esc230YsqRZCzTJWgcdhqYQKIqytcmiSlJJvMz/fYcXyZKdeHYuWDukD0F5Oed8JL/vHFL+cuvEoTN0umHf6wVRFx94nXbH8/rtwSDoDCKvfzDwWiR0mk6KpxRmckoYV+0rnOSq4/bW8zr9Lu73dz3cIrvdTnewG/QDvEvAS9hvtQakH7mxpNP5HOzCWGQJnn225tBDJnEScpo6wy9fm06GOUSSlDvD26WhTaEmOKAJTL3AfEwl+lRAXl6CnGWqHTKST2kq/bjo/GAdHNsR9P4YRsBIofKaDr2RNA0pwIlwImjTmeI0xJLxWdnDKQ7P02TRMYlTCS4PhWAkxpIKJCcU0SmOE3QdywnCyABzHeXvRsR/AbhOW7mKKOwBUVjjlMQhIHIq3b7dUhh+vxiOjrHEI8lzInNe7jSLCRVmN0Ma4TyRR9U+M+E8kzFLjYnEQVJYsySfpmdmE53SQeUkcwFgaKb2Ri0WgsPCo9GEXX8qwJ7Eqd5FuysJIzgpW9GIYk4mJzFN1FGn+TSAuU0HS8njIJcKJpAigVmLOL6GqmLBTJpQfZRTnGVxOvYzzq5iHRDgT91xAg03Stg12It4nLqYqLW6cHrYPYH+Y939GfNYLfwU3IDxvOmImThKsBCL5cP++99yhd5sRh2OsvY14ZQx4XEmDyHUFbWLnTet9FqDdXwOuwveVnwu5Hfji5T4ArhH9bI8f/LNNH2JxZ+rgnv3EY3UMLoww9upbwO0C/Up5tyN3ipvpe9D1RadmQGru9aWujPss7K7AK1Jkw6MypC08Eqp9b261O6R2PchrVIwG2urrqHn0QmQRPiG7HZtOvgD9PNvqvF6vSDoBfsHnQUPByQKD4Kohw9IZ8G7a8i1fIr5n77OtRXptFbFYbPIdprYAEuhCcjPSR5S9FsBah1OK5KAMUh46bJCAOneid7dUiHtR1UmQ00kGYLDTGZQj0pIqnNRreQESxQLJOC0XHTBUGxXVbFoohnL0TQXEqZJGKmJr1biut+v7iwdbO/xnVz5IYT59ALcX18I8ILYeOJL9rALowt4YTE0BA+uJt98jlZV+wQet1P8BosvqyBb3QkrbAHnno6XdD0qOq2mO+s1bYrciqQrRc37fuX1o6hHAU/iaawJYXT/9IIK13KKejUaEVIR1BM8qjYIXhD66GgVyTaE7j6sSL0w+gdgtMlGpk+BN/yA/6yb5uy9ukxfvTokcAICKch7h3oNSK0B5QKWrW8fUejrHhb8QQncPEbagblkcAonnMI9Q4vCRcrjuSIcMo9IdV9hUaTuIsEMvW7BnQW95Zxx9A64l6gQI2p2ToO5gsqg3yBM80AgyyuUZwAs4wBV2Vw67qWDcAT7WMBT5vQGT7OEDgENR2LCuIRTIOgyhzoVFhNdOObxmHKX5Jyrq5SeqI5RrwuivlG+7MpKL6pz7zK9TJVvuezTb/t+xLhPMZnogvfGTAzjKCrm/qI4A8qgF/GUuiIPJAfSNFJ6XR9qSBeubJraDWXaPghzqsJQ09rZaaJVo52dIiSeiSLkKZYTxVLGGwqJ8nuWTymPiXG/g/ZQv9f11D9lH0eosbAnqL1TnLAJbf7aQHkRpQRjvvhY0MBqH0TJLWgwylV8O6pG9AvUNJs2gIhcTsdwBjhxITvhcdXeQsmXt0ffJ4ppzny+eOOv/WZFe7WMGjx1ct8gepHcf17K7sHW6X3/Jb3/b9P70gtgPa1IjUiQZVTSflpib4CgIPaojH8Xpm0I3nu5kP/n/H6mu0pBiJcLyzNcWDa+rtQK/Rf9rVrt8Vf1pcl8uT41BXmIzq8ohzsJevcRqY/d1ga9Ris3F7OptjbDBDtzd43Jyuruqux4bQqK2vVqysLZ02bADcKXpd0EX0Fjc99ETpOlzPfu4vTDIu8dPLKw9/b3O72XzPfoyp5dh+2Qsyyza3vOx5umyEs2fHm+qecbKLnRam73lCucVbZv4Zfanjb6yabh36mAlPzJPryKPI8Iy2Ia2kw9tHPPWPkIXHkadkhgIpwwqBK1ooH+RpaewWxpyFjuBRVwJOD3tVTRuEyRjVqtQGX0bctRHYDmvC1wQPq7PevdLMsZtBpip+7G3W4hekeG1bKof0xWC6j+/tFYRn2/R/U78/ABdXbjAMewQYrWtSAF1x8B/DOQOooJ1mwREstc1EJcVcZ9M/6IaG8F1BIAHFZiKNncb7/O268JxYKCclQik1QnYE1QSJcIcga8DVE2YZIhqqoSlDaVUsvLlmu1pa46X/8B0wM6xCUkAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=da5ad978f14153107f44b2d11cb8deec"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SF - Overdue HQ task reminder">825ff0b4f18d13107f44b2d11cb8dee1</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 16:30:13</sys_created_on>
+        <sys_id>36545dbcf10153107f44b2d11cb8de49</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-08 07:40:55</sys_updated_on>
+        <ui_id>4c28355e-9196-4bca-83cd-503fc7e7a6a3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX207jMBD9lSrPUZXQUlieQFy0SGXR0ooXlrWc2GktXCfYTi+g/vuOYyeN2sC2qyKB9tFzsc/MnOM4D68eI96Jd5x0gwCHh8dHQdDpBEGv14lxGEWdXhwFUTfyfE/gCYVIjSNOYTnFPDfrOVIiRkqnkiY8naEAjZ/tEmmsniCSMJVxvLh3Cd9/tgbG3RpadzxmnEgqvJOHR9/LsIRzNJXeyeuaa1ugHEeUQ+jQIV0DrhdZtUSFz9r69bTWD+tIJTFQAt+jc00FoYAhwVxR35tgQTAUsqgskmJyK/jKMGZCw46eCZ4r9gLnHgcmLqFQVUytr1oi1ylrTi6wxgMt81jn0oXG45TFVNl+EJrgnOvzus0G3GaapcKm2LJtdsrzifhh2+FVG5SDAUuuAATNTKEGuSsjGYzT2V2J8oqJoifOydMY82qFtZYsyrXB8+pRTiewEZrgLGNihDKZTlmRDFgm7RGHRbtgDaGKjUQbxwZ4G/qK21dgvyjM91gyU8UNbAPJAIhxYAiyI1RpLotWTlHMc1U4JBbK7uUtfU8t1DnHSq0qh5aj59zgtn1wFSPbNJMSS5bpM9hiSl1xS38rrRwGK8rFqSDMoFA1weBi0185JBOYLv1Ncmg61vTusn82vL6/7A9PJ0xAD0/xKD0NNxX0DzvsU2RFhaXIzuslNpXt5LZh6zdt4OQW7k1uUMdXEpyZ5qfT2+4Ksi34i4zio3dJdrjik0qlRraXNR2VpN/UR82zG++3gFTy/tYwtRUt3kLpaJ8wyknTV+bKONa+Mgf/51fmU5IeABFkp8cEZ6J4MgDQj1JD8P6V+22NZwW9VloobFjFDd+Klk5bLzsrYQs4pRIGcHZraPE0QCzv/4Iy63d/aXQC6OxNAJ2D/QjgtSqzamRDz8tXoplmGf9i4vF6PFCwlhAumwS205nhrmceLDcF3NlJwXWyWc/FG5zb83PyDUX6H3kFjCHVnYesftGMkRHVq9PLKJLqGeZPTX7HOFQOqijvA56m3Xdl2wtXEgWlIEkVDK/+Ng3hubR5h4S+Ne92hWyBpWzHDZ637iowjQjdNQJKp6NiNvV75LqyOpJ39/iA/LRf0nJYjRosZ/Yl/uj2J4THP7W6g2LREAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=36545dbcf10153107f44b2d11cb8de49"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SF - Overdue HQ task reminder">825ff0b4f18d13107f44b2d11cb8dee1</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>b35814ef-ec43-4b52-ac67-ab3bf77b109b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 17:02:07</sys_created_on>
+        <sys_id>31ab913cf14153107f44b2d11cb8de65</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-08 07:40:55</sys_updated_on>
+        <ui_id>0a09d757-4e9b-4528-9079-6560590f158b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WW0/jRhT+KyM/JZAYO8nSEB4qtJRupQVUQLxsttbYPk6ma894Z8aBbJT/3jMXJ+EiyqrbB9TyEuZcv3Pm+2x/WgUsDybBCPIoPooPs2E8HA6iaDAexenhMI0H+ZACxEEv4LQCjJSQCZnjeUHLxhhWqygajkd0PO5HNM76o+HoqJ+OU9rPxoOjfBzHR9m4CJmGar3GvJypuqTLW5+OlmzOylwCDyafPveCmkrspEEGk9Uj12uhljSFEkOvWqyPsetlbc65yJoKuE5Ya/zoM0+9h/x2ih5MMnDiqBfAvQaeAwIpaKmgF1SU51QLuQwmWjZokEDzS14uNxFzxrUbtKL3in3DzqPIxBWAk2V+CZtj4hfkzMUp1fQaK2e6kZt9CZaBcjvJoaBNqd/v2lzAZa2Z4C5F07Rss0XZVPzCbSTYFNi5j0YhCKjNnAa5G6u4nou7qxbkGeN2JX7EUmS03Jyo1pKljTZwVgGUYHdc0bpmfJbUUiyYTUYoVTgr8RAWpbjDnorNeEgzgzvErdLwDO2n1nxLJTNDnGMZTF73ArVU70uq1HYU3GHytTFI3GB+hMRuwa4gsUwwyZlktT7BVgvwwNc9L4b03UsMy462hNqpuRXEfaJ4lijkBNixomT+1R0TTdWXpxL48Du5Nm5y49zfp4dXoG31cGNZ8Dx6L4knto+7ueTCObwg3v0wQYzfkiD8GG9eEX+ng2jw4pN2h0mW+mpHA4hCJxIqu5Rpg2+IvMj7rhnkf9wJ+SXhAvfxxPdUHv+o1vdp6RUTt1o6Y1Dm6pkVtEKCCofQkLiVPBKTd5Jb79y8YX6YouLDyP69IV39B140bkRnM5i35DWnl2KDg70p39s7yXD5ihi4BycWPzH4SaNwZKLnQIo8sRaR/gmZDsm1LUCqRmkiAS+XE0osKUNiKl4a6hHeVCn+MEVEUSjQJF2S/ZgwTn6RUkjyATlYmhbX4LZmwSwoK+17QVgKKOIpRZoagdUSoZqcaRBOA0ILFF4Lz6TDPUUZwATRSKLmQmq8gYw4GbeBIV7xbAYyzBqJjNChDTRXaOfCrsemlp9sU8UYD6Z8yk1t/bhmMkiSQsgEaDa3X6bHLjBnRdHG/mr4gqKAG1ZBqJpUSyRMh8PdQ1dHhzNwrO6Y1MFPeQOmDbhTt9sjT5O63bYlXaq25TnV8xAV3Il77n9kq5Adg8r0uMBPUsky16pLDsj4cGQ1bov5DbimlwuQCIO0j02izMesFv5D45xyijslHjDZdzD2fbY5dVSXCFelu4nqbNGCxzwgP7dZfYKLp+a5lptWVzDD26Fl2y30YRMf78/dY5SQogvIN0+Gde/hQ/9/bfw72vCOB+zsdLd0fu5q1uvPfwGSExZGNQ4AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=31ab913cf14153107f44b2d11cb8de65"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=825ff0b4f18d13107f44b2d11cb8dee1"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=825ff0b4f18d13107f44b2d11cb8dee1^sys_idNOT INe156d1b0f14153107f44b2d11cb8de35,f8a59170f14153107f44b2d11cb8def2"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0e4c957cf14153107f44b2d11cb8de79</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SF - Overdue HQ task reminder">825ff0b4f18d13107f44b2d11cb8dee1</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>00384a88-0a1c-4349-b8ba-c829d8119c8f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 16:38:53</sys_created_on>
+        <sys_id>e156d1b0f14153107f44b2d11cb8de35</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:50</sys_updated_on>
+        <ui_id>b35814ef-ec43-4b52-ac67-ab3bf77b109b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/TMBT9K1Oe2ygf7ZT2bWJMmsRaYNUkhIZ1Y9+sFk4cbGdbifLfuU7SbmIbIOAFibf63K9zbu5R20A3rm6c3egTa+VNFSw/Xk8CWXmMfrdBBSUGy4DrSkgndcV6YBLcgmp8YKXdkcFSVgLFkdMCdhQU0tYKdlc/yuFbqYTBcWINhvo6NMGy/S7kdjUyBTkqanXpjKxuqFwKehURFPGCxzxNjtMkipJsFufHaR4nIgWElPL2ha/2Ao7e9MjkRWV+HuF2P0kb4WnF0STAe4deRLAsQFmcBCVUApw2uwNiEMS6Ug/AVlaO2gU++d7Kr9Q7mc99YoGkkeMQPDzZuLwB5lstOa5rT3BAHORqrOFaNWW1GnT4tWMBjXL7tRPSWOqHtSftWYyUisutvnu/H3jmv4s5BJXmoA4vcLSGvHFo/YdBhSU1YiXUNS2H1Ubfyr6YuJThjaJHWCh9R0P9NYXAPfGQdgThGeGnPXwFRnoVF9SGigeaOVjJWX951M4ZktD1a2FfGk9oEDhKYcM2KMFyI2t3QnNucWTdTZ6e7aOLbdsoSrMZZNk0gphPZ+lsMc2zHKY8SxYii+misiKUDstQgXVsPF3TdeeXry/ebj58Wr37gyar9Wa9attTkGrH4tA0FbMOjGO0JWROlth1Tz30j7D+G65ewLyYx9H8eVfPjp9z9TN+ftnKyU+s7I/vF50cRdF/Kz+2srRssOSorR/+206+9rYdJtjhbgRyaYnIxmPn+/8pH9jRAUj+GLrT5rOX8IB13wB8CTYa8QYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">864c957cf14153107f44b2d11cb8de77</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SF - Overdue HQ task reminder">825ff0b4f18d13107f44b2d11cb8dee1</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 16:35:50</sys_created_on>
+        <sys_id>f8a59170f14153107f44b2d11cb8def2</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:50</sys_updated_on>
+        <ui_id>00384a88-0a1c-4349-b8ba-c829d8119c8f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51STW/bMAz9Lzonhj8SN86twFCgh65AV/QyFAYt0YlQWdIkOaln+L+Pip1s6HEnm4/k43siR2b6YPvgX8299/Kg2f7n+4pJHTH6H5mGDtmeyYCdZyt2AtXHeBw3PN8V2y2uq6wq15uGw3pXcLHepkXL7/AOSiiSF+TGCT9N1CqktwqGt/9n4EephMNFpAVH2gI6th+/pMJgsVbQoKJBCwP1S0FhVom2ytKKF3lZ5Gma7zZZUxZNlosCUJRUd+18XEx/eYPITqG78dInqsjTFcPPgFogDWpBeVyxDrSAYNzA9sH1BDgE8azVcKs4Sh2IjsXaTy9/E3eWprGwRXLEcU7ewnp5yBnmRyM5PtsgjZ6RAI1aerhRfae/z/LjCrCFXoXrCgjpPfGhjZqjikVS++Nozi/XgQ9SX/wtSWU4qFsEITjZ9AF9XAMq7Iio7sBaqQ+1deYkL82kpUsOioKkVeZMQ+O5JcCj8ISeCJIHwr9d4DdwMrp4Ihpqni7u6199nDv7WBTXs2kq8NxJG+6J7oSLuOk93uvM5OfDEMilp4GvEXu8XnlMDLRkyf+FzsZ9RKl/sekP/LwzGS8DAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=825ff0b4f18d13107f44b2d11cb8dee1"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=825ff0b4f18d13107f44b2d11cb8dee1"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_825ff0b4f18d13107f44b2d11cb8dee1"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_825ff0b4f18d13107f44b2d11cb8dee1"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Daily at 08:00: finds overdue open HQ store tasks, emails the store manager (copies the regional manager when 2+ days overdue), logs a work note and stamps Last Reminder so no task is reminded twice on the same day.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>sf__overdue_hq_task_reminder</internal_name>
+        <label_cache>[{"name":"00384a88-0a1c-4349-b8ba-c829d8119c8f.item.assigned_to.email","label":"2 - For Each➛HQ Store Task Record➛Assigned to➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"e5b4ec2c-aabb-4c35-8375-d979a557348d":["ah_to"]}},{"name":"Daily_1.run_start_date_time","label":"Trigger - Run Daily ➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{"b35814ef-ec43-4b52-ac67-ab3bf77b109b":["condition"]},"attributes":{"test_input_hidden":"true"}},{"name":"00384a88-0a1c-4349-b8ba-c829d8119c8f.item.last_reminder","label":"2 - For Each➛HQ Store Task Record➛Last Reminder","reference":"","reference_display":"Last Reminder","type":"glide_date","base_type":"glide_date","parent_table_name":"x_snc_storeflow_0_hq_store_task","column_name":"last_reminder","usedInstances":{"b35814ef-ec43-4b52-ac67-ab3bf77b109b":["condition"]}},{"name":"00384a88-0a1c-4349-b8ba-c829d8119c8f.item","label":"2 - For Each➛HQ Store Task Record","reference":"x_snc_storeflow_0_hq_store_task","reference_display":"HQ Store Task","type":"reference","base_type":"reference","usedInstances":{"e5b4ec2c-aabb-4c35-8375-d979a557348d":["record"],"0a09d757-4e9b-4528-9079-6560590f158b":["record"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"4c28355e-9196-4bca-83cd-503fc7e7a6a3.Records","label":"1 - Look Up Records➛HQ Store Task Records","reference":"x_snc_storeflow_0_hq_store_task","reference_display":"HQ Store Task","type":"records","base_type":"records","usedInstances":{"bcf76425-ecb8-4463-8eef-b48cb38bdbef":["items"],"00384a88-0a1c-4349-b8ba-c829d8119c8f":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>SF - Overdue HQ task reminder</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="SF - Overdue HQ task reminder">825ff0b4f18d13107f44b2d11cb8dee1</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 17:18:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>437f95f0f18153107f44b2d11cb8dee3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:51</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=437f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_variable_value action="delete_multiple" query="document_key=437f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=437f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=437f95f0f18153107f44b2d11cb8dee3^sys_idNOT INcf7f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>437f95f0f18153107f44b2d11cb8dee3</id>
+        <name>SF - Overdue HQ task reminder</name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 17:18:51</sys_created_on>
+        <sys_id>cf7f95f0f18153107f44b2d11cb8dee3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:51</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=cf7f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=437f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=437f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=437f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=437f95f0f18153107f44b2d11cb8dee3^sys_idNOT INc37f95f0f18153107f44b2d11cb8def3"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="SF - Overdue HQ task reminder">437f95f0f18153107f44b2d11cb8dee3</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 17:18:51</sys_created_on>
+        <sys_id>c37f95f0f18153107f44b2d11cb8def3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:51</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/21STWvcMBD9K0XnjZF3kzb1rRAWemgDyZJLCGYsjXcFo4/K8iZuyH/vyFaWfFToMm80b9576P5ZEHRIohE7Y1GshHEJowPaTQEZ3ZPR2KalZ8FpSD5OoklxxJXoo7c7tIEg8eMeaGDQR41RNLWUK3EEGvF2Gn5q5mIGBzazFr65y2X9/Zs8kzXfL/KykZIvd9XBkI7oRHP/sBIBIs+mzPz8oWUy+Qb0OWol1WbNR8r15Xndfd109VpvAPGCCT84fa8l/cfvWyf4lNBp1Cebn8KICPra0XR6ceAsF9sWngbzFwtVxB5ZvMKleSpbbQaOclpgdfBG4XVIxrsFSdBRmVGeRut+Lw641tjDSOmuBMrIODAfhqw5qyiS+tuDf7x5Xbg1bjZYmuQV0KmClKLpxoRDThwJLRO1FkIwbt+G6I9mHmYttppjq3ryj7x0MHtXgcrCK44Iqi3jVzN8B9FkF7+YhodfZvftnzHvXXwUxe1imh+UULYGqXyiQUUT0g9ecHz9dS8P/wDP0+DYygIAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=437f95f0f18153107f44b2d11cb8dee3^sys_idNOT INcb7f95f0f18153107f44b2d11cb8def0,c77f95f0f18153107f44b2d11cb8def1,c37f95f0f18153107f44b2d11cb8def2"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SF - Overdue HQ task reminder">437f95f0f18153107f44b2d11cb8dee3</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 17:18:51</sys_created_on>
+        <sys_id>cb7f95f0f18153107f44b2d11cb8def0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:51</sys_updated_on>
+        <ui_id>4c28355e-9196-4bca-83cd-503fc7e7a6a3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX207jMBD9lSrPUZXQUlieQFy0SGXR0ooXlrWc2GktXCfYTi+g/vuOYyeN2sC2qyKB9tFzsc/MnOM4D68eI96Jd5x0gwCHh8dHQdDpBEGv14lxGEWdXhwFUTfyfE/gCYVIjSNOYTnFPDfrOVIiRkqnkiY8naEAjZ/tEmmsniCSMJVxvLh3Cd9/tgbG3RpadzxmnEgqvJOHR9/LsIRzNJXeyeuaa1ugHEeUQ+jQIV0DrhdZtUSFz9r69bTWD+tIJTFQAt+jc00FoYAhwVxR35tgQTAUsqgskmJyK/jKMGZCw46eCZ4r9gLnHgcmLqFQVUytr1oi1ylrTi6wxgMt81jn0oXG45TFVNl+EJrgnOvzus0G3GaapcKm2LJtdsrzifhh2+FVG5SDAUuuAATNTKEGuSsjGYzT2V2J8oqJoifOydMY82qFtZYsyrXB8+pRTiewEZrgLGNihDKZTlmRDFgm7RGHRbtgDaGKjUQbxwZ4G/qK21dgvyjM91gyU8UNbAPJAIhxYAiyI1RpLotWTlHMc1U4JBbK7uUtfU8t1DnHSq0qh5aj59zgtn1wFSPbNJMSS5bpM9hiSl1xS38rrRwGK8rFqSDMoFA1weBi0185JBOYLv1Ncmg61vTusn82vL6/7A9PJ0xAD0/xKD0NNxX0DzvsU2RFhaXIzuslNpXt5LZh6zdt4OQW7k1uUMdXEpyZ5qfT2+4Ksi34i4zio3dJdrjik0qlRraXNR2VpN/UR82zG++3gFTy/tYwtRUt3kLpaJ8wyknTV+bKONa+Mgf/51fmU5IeABFkp8cEZ6J4MgDQj1JD8P6V+22NZwW9VloobFjFDd+Klk5bLzsrYQs4pRIGcHZraPE0QCzv/4Iy63d/aXQC6OxNAJ2D/QjgtSqzamRDz8tXoplmGf9i4vF6PFCwlhAumwS205nhrmceLDcF3NlJwXWyWc/FG5zb83PyDUX6H3kFjCHVnYesftGMkRHVq9PLKJLqGeZPTX7HOFQOqijvA56m3Xdl2wtXEgWlIEkVDK/+Ng3hubR5h4S+Ne92hWyBpWzHDZ637iowjQjdNQJKp6NiNvV75LqyOpJ39/iA/LRf0nJYjRosZ/Yl/uj2J4THP7W6g2LREAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cb7f95f0f18153107f44b2d11cb8def0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SF - Overdue HQ task reminder">437f95f0f18153107f44b2d11cb8dee3</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>b35814ef-ec43-4b52-ac67-ab3bf77b109b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 17:18:51</sys_created_on>
+        <sys_id>c77f95f0f18153107f44b2d11cb8def1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:51</sys_updated_on>
+        <ui_id>e5b4ec2c-aabb-4c35-8375-d979a557348d</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c77f95f0f18153107f44b2d11cb8def1"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SF - Overdue HQ task reminder">437f95f0f18153107f44b2d11cb8dee3</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>b35814ef-ec43-4b52-ac67-ab3bf77b109b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 17:18:51</sys_created_on>
+        <sys_id>c37f95f0f18153107f44b2d11cb8def2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:51</sys_updated_on>
+        <ui_id>0a09d757-4e9b-4528-9079-6560590f158b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WW0/jRhT+KyM/JZAYO8nSEB4qtJRupQVUQLxsttbYPk6ma894Z8aBbJT/3jMXJ+EiyqrbB9TyEuZcv3Pm+2x/WgUsDybBCPIoPooPs2E8HA6iaDAexenhMI0H+ZACxEEv4LQCjJSQCZnjeUHLxhhWqygajkd0PO5HNM76o+HoqJ+OU9rPxoOjfBzHR9m4CJmGar3GvJypuqTLW5+OlmzOylwCDyafPveCmkrspEEGk9Uj12uhljSFEkOvWqyPsetlbc65yJoKuE5Ya/zoM0+9h/x2ih5MMnDiqBfAvQaeAwIpaKmgF1SU51QLuQwmWjZokEDzS14uNxFzxrUbtKL3in3DzqPIxBWAk2V+CZtj4hfkzMUp1fQaK2e6kZt9CZaBcjvJoaBNqd/v2lzAZa2Z4C5F07Rss0XZVPzCbSTYFNi5j0YhCKjNnAa5G6u4nou7qxbkGeN2JX7EUmS03Jyo1pKljTZwVgGUYHdc0bpmfJbUUiyYTUYoVTgr8RAWpbjDnorNeEgzgzvErdLwDO2n1nxLJTNDnGMZTF73ArVU70uq1HYU3GHytTFI3GB+hMRuwa4gsUwwyZlktT7BVgvwwNc9L4b03UsMy462hNqpuRXEfaJ4lijkBNixomT+1R0TTdWXpxL48Du5Nm5y49zfp4dXoG31cGNZ8Dx6L4knto+7ueTCObwg3v0wQYzfkiD8GG9eEX+ng2jw4pN2h0mW+mpHA4hCJxIqu5Rpg2+IvMj7rhnkf9wJ+SXhAvfxxPdUHv+o1vdp6RUTt1o6Y1Dm6pkVtEKCCofQkLiVPBKTd5Jb79y8YX6YouLDyP69IV39B140bkRnM5i35DWnl2KDg70p39s7yXD5ihi4BycWPzH4SaNwZKLnQIo8sRaR/gmZDsm1LUCqRmkiAS+XE0osKUNiKl4a6hHeVCn+MEVEUSjQJF2S/ZgwTn6RUkjyATlYmhbX4LZmwSwoK+17QVgKKOIpRZoagdUSoZqcaRBOA0ILFF4Lz6TDPUUZwATRSKLmQmq8gYw4GbeBIV7xbAYyzBqJjNChDTRXaOfCrsemlp9sU8UYD6Z8yk1t/bhmMkiSQsgEaDa3X6bHLjBnRdHG/mr4gqKAG1ZBqJpUSyRMh8PdQ1dHhzNwrO6Y1MFPeQOmDbhTt9sjT5O63bYlXaq25TnV8xAV3Il77n9kq5Adg8r0uMBPUsky16pLDsj4cGQ1bov5DbimlwuQCIO0j02izMesFv5D45xyijslHjDZdzD2fbY5dVSXCFelu4nqbNGCxzwgP7dZfYKLp+a5lptWVzDD26Fl2y30YRMf78/dY5SQogvIN0+Gde/hQ/9/bfw72vCOB+zsdLd0fu5q1uvPfwGSExZGNQ4AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c37f95f0f18153107f44b2d11cb8def2"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=437f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=437f95f0f18153107f44b2d11cb8dee3^sys_idNOT IN4f7f95f0f18153107f44b2d11cb8deed,c77f95f0f18153107f44b2d11cb8deef"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">864c957cf14153107f44b2d11cb8de77</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SF - Overdue HQ task reminder">437f95f0f18153107f44b2d11cb8dee3</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 17:18:51</sys_created_on>
+        <sys_id>4f7f95f0f18153107f44b2d11cb8deed</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:51</sys_updated_on>
+        <ui_id>00384a88-0a1c-4349-b8ba-c829d8119c8f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TXW+jMBD8L34miI+EJnmrWlWqdHeV0qovpypa7CWxzticbZJyiP9+60Bo1cc+wY53Z2cG0zPT+qb17sXcOicPmm1/v0VM6oDRe8801Mi2THqsHYvYCVQb6r5f8mydr1a42KSbYrEsOSzWOReLVZJX/AZvoIA83iE3VrhhoFEhXaOge/0+Az9KJSxOIhuwpM2jZdv+y5EUtCDdiGqTJhueZ0WeJUm2XqZlkZdpJnJAURChghIVtT5O7r6Y9V0TSjtKmIAf08xuRukRRGRJxPDdoxZI6ytQDiNWgxbgje3Y1tuWAIsgnrTq5o6j1J7oWOh9d/IfbUyTJDRWSIY4jodzuZ9yHOHqHjw8EzX3rZ1a+dFIjm6MQmAFrfJ3n7Gx4anx0uhxxEOprtNGtbX+NSbBZoLrZyOkdSQCm2A0SJ98VM9Hc95dVT5IfQllOlSGg5or8N7KsvVBT89QYU1E+xqaRurDvrHmJC/DpKWOD4qKuFLmTEvDFY2BB+Ex5QrxA+H3F/gVrAwufhINDQ8Rc527U+DchxcKcf+3DUpGZ5OH/RhDGOFWNv6WFpxwkju8hVs/cs+ZculIwkvAHq//Sjjo6AZJ/hk6G/sniP/Ahv8NL0AvdQMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0e4c957cf14153107f44b2d11cb8de79</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SF - Overdue HQ task reminder">437f95f0f18153107f44b2d11cb8dee3</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>00384a88-0a1c-4349-b8ba-c829d8119c8f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 17:18:51</sys_created_on>
+        <sys_id>c77f95f0f18153107f44b2d11cb8deef</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:51</sys_updated_on>
+        <ui_id>b35814ef-ec43-4b52-ac67-ab3bf77b109b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K8jPaZSPFqV9QzAkJGi3USFNE7NubIdac+LMdoAsyn/nukkLGuwDsZdJe6vPvb73nJPr247oxtWNs2t9ZK28qcji83VAZOUx/N2RCkpBFoTpiksndUW3QEBuQTU+sNTuwIhSVlzwA6c5tBjk0tYK2qtf5bCNVNyIsWMNBus6Ycii+yEkOZYoIijiOYtZmhymSRQl2TTOD9M8TngKAlIsqCAXClOPd1QPzrdI8FMNrq09bp2R1c14Ph+rXO5AbbhnFUcBEfdOeA1kUYCyIiAlVBycNu0eMQL4qlKPwEZWDssRn3xv5XdsmMxmPrEQKJGJIbg/0tG7AS5OwAFSaZhrzJjKNloyYQdzuCigUe74KTYkrGovdbjiIFe721o1ZbUcHCH7ArtPhUhjkYSovVJPfdRRXG703ccdy1P/Lc0+qDQDtT+BQ+/yxnk+HRFKlFiIllDX6Citjb6V28vIpQxvFB7CQuk7bOonMATmiYdoLISniJ9s4Ssw0qu4wDJ4eaCZg5WMbqcVy6FNgvQBsa09VmDto0h0l35rPMVB8iiODv74K8zI2h1h51sx6uiD58P/ZO67LorSbApZNokgZpNpOp1P8iyHCcuSOc9inNasCKUTZYhkHB0fgOn7s8t3F+/Xn74sP7yhyHK1Xi277gSkamkcmqai1oFxFH0T1MlS9P3zl/iPsH7dbpjDrJjF0ezl3TA9fGk3vLAVXrkQkt8sBD+Nf7gPoij6vxDevBCkpcMzHrVtm//FfXDtH//Qc+81kxaprT12tvvP9IEWh0uyp9CdNl+9qEesfwA0qOdifQcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=437f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=437f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_437f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_437f95f0f18153107f44b2d11cb8dee3"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>825ff0b4f18d13107f44b2d11cb8dee1</sys_id>
+        <latest_snapshot>437f95f0f18153107f44b2d11cb8dee3</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-hotfix1-06-18-2026_06-19-2026_0938.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=825ff0b4f18d13107f44b2d11cb8dee1^sys_idNOT INd37fd5f0f18153107f44b2d11cb8de0b"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"d37fd5f0f18153107f44b2d11cb8de0b","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>825ff0b4f18d13107f44b2d11cb8dee1</plan_id>
+        <snapshot>406e2d91114113107f4489938173ed3e</snapshot>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-06 17:18:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d37fd5f0f18153107f44b2d11cb8de0b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:18:52</sys_updated_on>
+        <trigger display_value="">137fd5f0f18153107f44b2d11cb8de09</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=825ff0b4f18d13107f44b2d11cb8dee1"/>
+</record_update>

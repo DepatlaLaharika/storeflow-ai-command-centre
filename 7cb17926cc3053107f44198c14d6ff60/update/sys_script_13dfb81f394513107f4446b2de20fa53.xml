@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_snc_storeflow_0_hq_store_task</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>HQ task - lock content after issue</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+  if (String(previous.verification_status) == 'not_submitted' || previous.verification_status.nil()) return;
+  if (gs.hasRole('admin')) return;
+  if (String(gs.getUserID()) == String(current.assigned_to)) return;
+  var f = ['store','task_type','due_date','evidence_required','reviewer','short_description','instructions','submission_count','assigned_to'];
+  for (var i = 0; i < f.length; i++) {
+    if (current.isValidField(f[i]) && current[f[i]].changes()) {
+      gs.addErrorMessage('This task has been issued. Only review comments and verification status can be changed by HQ.');
+      current.setAbortAction(true);
+      return;
+    }
+  }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>Laharika2</sys_created_by>
+        <sys_created_on>2026-12-14 09:25:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>13dfb81f394513107f4446b2de20fa53</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>HQ task - lock content after issue</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+        <sys_update_name>sys_script_13dfb81f394513107f4446b2de20fa53</sys_update_name>
+        <sys_updated_by>Laharika2</sys_updated_by>
+        <sys_updated_on>2026-12-14 10:32:49</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=13dfb81f394513107f4446b2de20fa53"/>
+</record_update>

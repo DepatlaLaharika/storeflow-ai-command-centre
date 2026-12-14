@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="review_comments" label="Review Comments" language="en" table="x_snc_storeflow_0_hq_store_task">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>review_comments</element>
+            <help/>
+            <hint/>
+            <label>Review Comments</label>
+            <language>en</language>
+            <name>x_snc_storeflow_0_hq_store_task</name>
+            <plural>Review Comments</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>Laharika2</sys_created_by>
+            <sys_created_on>2026-12-05 21:19:09</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Review Comments</sys_name>
+            <sys_package display_value="StoreFlow AI Command Centre" source="x_snc_storeflow_0">7cb17926cc3053107f44198c14d6ff60</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="StoreFlow AI Command Centre">7cb17926cc3053107f44198c14d6ff60</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_storeflow_0_hq_store_task_review_comments_en</sys_update_name>
+            <sys_updated_by>Laharika2</sys_updated_by>
+            <sys_updated_on>2026-12-05 21:19:09</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
